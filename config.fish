@@ -18,7 +18,10 @@ fish_add_path /home/nikitaivanov/.nvm/versions/node/v24.18.0/bin
 fish_vi_key_bindings
 set fish_cursor_insert block  # keep insert mode with block cursor
 
+set -gx SHELL /Users/nivanov/.nix-profile/bin/fish
 
 alias ls "ls -lh"
-
-
+alias locount /Users/nivanov/code/rust/locount/target/release/locount
+alias gram /Users/nivanov/code/rust/gram/target/release/gram
+alias neovide /Users/nivanov/code/rust/neovide/target/release/neovide
+alias dua /Users/nivanov/code/rust/dua-cli/target/release/dua
